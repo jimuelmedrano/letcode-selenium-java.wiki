@@ -1,7 +1,7 @@
 ## Documentations
 * Selenium Website: https://www.selenium.dev/
 
-## Youtube Tutorials:
+## Youtube Tutorials
 * Full course (10hrs): https://www.youtube.com/watch?v=9p6NNapsUvQ
 * Selenium + Java + Maven + TestNg in Intellij setup: https://www.youtube.com/watch?v=h4J58ZAWMW4
 * Selenium + Cucumber + Java + Maven in BDD Framework: https://www.youtube.com/watch?v=At_wrl2Nh8M
