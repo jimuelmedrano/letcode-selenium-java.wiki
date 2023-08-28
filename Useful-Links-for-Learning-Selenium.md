@@ -1,6 +1,8 @@
 ## Documentations
 * Selenium Website: https://www.selenium.dev/
+* Waits: https://www.selenium.dev/documentation/webdriver/waits/
 * TestNG Annotations: https://www.javatpoint.com/testng-annotations
+* Send Keys: https://artoftesting.com/press-enter-tab-space-arrow-function-keys-in-selenium-webdriver-with-java
 
 ## Youtube Tutorials
 * Full course (10hrs): https://www.youtube.com/watch?v=9p6NNapsUvQ
