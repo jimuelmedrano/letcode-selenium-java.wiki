@@ -6,7 +6,7 @@
 * Selenium + Java + Maven + TestNg in Intellij setup: https://www.youtube.com/watch?v=h4J58ZAWMW4
 * Selenium + Cucumber + Java + Maven in BDD Framework: https://www.youtube.com/watch?v=At_wrl2Nh8M
 
-## Tools/Dependencies
+## Tools
 * IntelliJ(IDE): https://www.jetbrains.com/idea/
 * Gitkraken(Git GUI): https://www.gitkraken.com/
 * Install and setup Java on Ubuntu:  https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-ubuntu-22-04
@@ -14,6 +14,7 @@
 
 ## Setup/Fixes
 * Use Chromedriver Maven dependency to automatically download and update chromedriver: https://www.linkedin.com/pulse/adding-dependency-chrome-driver-maven-silpa-m-s/
+* Hooks: https://www.baeldung.com/junit-before-beforeclass-beforeeach-beforeall
   
 ## Maven Dependencies
 * Selenium Java: https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java
