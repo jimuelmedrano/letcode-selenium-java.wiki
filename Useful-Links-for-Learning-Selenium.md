@@ -11,5 +11,12 @@
 * Gitkraken(Git GUI): https://www.gitkraken.com/
 * Install and setup Java on Ubuntu:  https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-ubuntu-22-04
 * Install and setup Maven on Ubuntu: https://phoenixnap.com/kb/install-maven-on-ubuntu
-* Selenium-java Dependency: https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java
-* Testng Dependency: https://mvnrepository.com/artifact/org.testng/testng
+
+## Setup/Fixes
+* Use Chromedriver Maven dependency to automatically download and update chromedriver: https://www.linkedin.com/pulse/adding-dependency-chrome-driver-maven-silpa-m-s/
+  
+## Dependencies
+* Selenium Java: https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java
+* Testng: https://mvnrepository.com/artifact/org.testng/testng
+* Selenium Chromedriver: https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-chrome-driver
+* Webdriver Manager: https://mvnrepository.com/artifact/io.github.bonigarcia/webdrivermanager
