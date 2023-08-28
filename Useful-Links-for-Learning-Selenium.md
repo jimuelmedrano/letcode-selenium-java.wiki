@@ -1,5 +1,6 @@
 ## Documentations
 * Selenium Website: https://www.selenium.dev/
+* TestNG Annotations: https://www.javatpoint.com/testng-annotations
 
 ## Youtube Tutorials
 * Full course (10hrs): https://www.youtube.com/watch?v=9p6NNapsUvQ
@@ -14,7 +15,6 @@
 
 ## Setup/Fixes
 * Use Chromedriver Maven dependency to automatically download and update chromedriver: https://www.linkedin.com/pulse/adding-dependency-chrome-driver-maven-silpa-m-s/
-* Hooks: https://www.baeldung.com/junit-before-beforeclass-beforeeach-beforeall
   
 ## Maven Dependencies
 * Selenium Java: https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java
