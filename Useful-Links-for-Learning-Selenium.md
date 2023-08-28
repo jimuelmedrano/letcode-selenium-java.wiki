@@ -15,7 +15,7 @@
 ## Setup/Fixes
 * Use Chromedriver Maven dependency to automatically download and update chromedriver: https://www.linkedin.com/pulse/adding-dependency-chrome-driver-maven-silpa-m-s/
   
-## Dependencies
+## Maven Dependencies
 * Selenium Java: https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java
 * Testng: https://mvnrepository.com/artifact/org.testng/testng
 * Selenium Chromedriver: https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-chrome-driver
