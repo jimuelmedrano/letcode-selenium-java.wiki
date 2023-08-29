@@ -17,6 +17,7 @@
 
 ## Setup/Fixes
 * Use Chromedriver Maven dependency to automatically download and update chromedriver: https://www.linkedin.com/pulse/adding-dependency-chrome-driver-maven-silpa-m-s/
+* (IMPORTANT) Create test suite xml files to enable testng run in maven: https://howtodoinjava.com/testng/how-to-execute-testng-tests-with-maven-build/ 
   
 ## Maven Dependencies
 * Selenium Java: https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java
