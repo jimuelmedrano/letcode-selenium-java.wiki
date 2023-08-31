@@ -1,6 +1,7 @@
 ## Documentations
 * Selenium Website: https://www.selenium.dev/
 * Waits: https://www.selenium.dev/documentation/webdriver/waits/
+* Mouse Actions(hold, drag and drop): https://www.selenium.dev/documentation/webdriver/actions_api/mouse/
 * TestNG Annotations: https://www.javatpoint.com/testng-annotations
 * Send Keys: https://artoftesting.com/press-enter-tab-space-arrow-function-keys-in-selenium-webdriver-with-java
 * Reporting tools(optional): https://www.browserstack.com/guide/top-selenium-reporting-tools
