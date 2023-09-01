@@ -5,6 +5,7 @@
 * TestNG Annotations: https://www.javatpoint.com/testng-annotations
 * TestNG Assertions: https://toolsqa.com/testng/testng-asserts/
 * Send Keys: https://artoftesting.com/press-enter-tab-space-arrow-function-keys-in-selenium-webdriver-with-java
+* Select and Options: https://www.selenium.dev/documentation/webdriver/support_features/select_lists/
 * Reporting tools(optional): https://www.browserstack.com/guide/top-selenium-reporting-tools
 
 ## Youtube Tutorials
