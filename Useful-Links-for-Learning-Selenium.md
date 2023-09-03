@@ -7,6 +7,7 @@
 * Send Keys: https://artoftesting.com/press-enter-tab-space-arrow-function-keys-in-selenium-webdriver-with-java
 * Select and Options: https://www.selenium.dev/documentation/webdriver/support_features/select_lists/
 * Alerts: https://www.guru99.com/alert-popup-handling-selenium.html
+* Switch Frame: https://www.selenium.dev/documentation/webdriver/interactions/frames/
 * Reporting tools(optional): https://www.browserstack.com/guide/top-selenium-reporting-tools
 
 ## Youtube Tutorials
