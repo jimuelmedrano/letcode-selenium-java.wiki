@@ -26,6 +26,7 @@
 * (IMPORTANT) Create test suite xml files to enable testng run in maven: https://howtodoinjava.com/testng/how-to-execute-testng-tests-with-maven-build/ 
 * Fix for Headless run issue: https://sqa.stackexchange.com/questions/33778/chromedriver-in-headless-mode-doesnt-work-correctly-because-of-windows-user-pol
 * Fix for connection reset: add implicit wait in the driver setup https://www.selenium.dev/documentation/webdriver/waits/
+* Get run time of java program: https://www.tutorialspoint.com/how-to-calculate-elapsed-execution-time-in-java
   
 ## Maven Dependencies
 * Selenium Java: https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java
