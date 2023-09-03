@@ -24,6 +24,7 @@
 * Use Chromedriver Maven dependency to automatically download and update chromedriver: https://www.linkedin.com/pulse/adding-dependency-chrome-driver-maven-silpa-m-s/
 * (IMPORTANT) Create test suite xml files to enable testng run in maven: https://howtodoinjava.com/testng/how-to-execute-testng-tests-with-maven-build/ 
 * Fix for Headless run issue: https://sqa.stackexchange.com/questions/33778/chromedriver-in-headless-mode-doesnt-work-correctly-because-of-windows-user-pol
+* Fix for connection reset: add implicit wait in the driver setup https://www.selenium.dev/documentation/webdriver/waits/
   
 ## Maven Dependencies
 * Selenium Java: https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java
