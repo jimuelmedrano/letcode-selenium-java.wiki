@@ -9,6 +9,7 @@
 * Alerts: https://www.guru99.com/alert-popup-handling-selenium.html
 * Switch Frame: https://www.selenium.dev/documentation/webdriver/interactions/frames/
 * Scroll into view: https://www.browserstack.com/guide/selenium-scroll-tutorial
+* Switch Window: https://www.selenium.dev/documentation/webdriver/interactions/windows/#switching-windows-or-tabs
 * Reporting tools(optional): https://www.browserstack.com/guide/top-selenium-reporting-tools
 
 ## Youtube Tutorials
