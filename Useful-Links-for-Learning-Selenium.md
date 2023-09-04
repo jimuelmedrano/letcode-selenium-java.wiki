@@ -10,6 +10,7 @@
 * Switch Frame: https://www.selenium.dev/documentation/webdriver/interactions/frames/
 * Scroll into view: https://www.browserstack.com/guide/selenium-scroll-tutorial
 * Switch Window: https://www.selenium.dev/documentation/webdriver/interactions/windows/#switching-windows-or-tabs
+* Check if element exists: https://www.w3docs.com/snippets/java/how-can-i-check-if-an-element-exists-with-selenium-webdriver.html#:~:text=To%20check%20if%20an%20element,the%20element%20does%20not%20exist.
 * Reporting tools(optional): https://www.browserstack.com/guide/top-selenium-reporting-tools
 
 ## Youtube Tutorials
