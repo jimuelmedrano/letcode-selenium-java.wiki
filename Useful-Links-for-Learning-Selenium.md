@@ -13,6 +13,7 @@
 * Check if element exists: https://www.w3docs.com/snippets/java/how-can-i-check-if-an-element-exists-with-selenium-webdriver.html#:~:text=To%20check%20if%20an%20element,the%20element%20does%20not%20exist.
 * Drag and Drop: https://www.selenium.dev/documentation/webdriver/actions_api/mouse/#drag-and-drop-on-element
 * Slider: https://findnerd.com/list/view/How-to-Automate-a-Slider-in-Selenium/739/
+* Java HTTP Request: https://zetcode.com/java/getpostrequest/
 * Reporting tools(optional): https://www.browserstack.com/guide/top-selenium-reporting-tools
 
 ## Youtube Tutorials
@@ -38,3 +39,4 @@
 * Testng: https://mvnrepository.com/artifact/org.testng/testng
 * Selenium Chromedriver: https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-chrome-driver
 * Webdriver Manager: https://mvnrepository.com/artifact/io.github.bonigarcia/webdrivermanager
+* JSON: https://mvnrepository.com/artifact/org.json/json
