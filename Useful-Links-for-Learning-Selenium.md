@@ -13,9 +13,6 @@
 * Check if element exists: https://www.w3docs.com/snippets/java/how-can-i-check-if-an-element-exists-with-selenium-webdriver.html#:~:text=To%20check%20if%20an%20element,the%20element%20does%20not%20exist.
 * Drag and Drop: https://www.selenium.dev/documentation/webdriver/actions_api/mouse/#drag-and-drop-on-element
 * Slider: https://findnerd.com/list/view/How-to-Automate-a-Slider-in-Selenium/739/
-* Java HTTP Request: https://zetcode.com/java/getpostrequest/
-* Test APIs for development: https://httpbin.org/
-* Random Data API: https://random-data-api.com/documentation
 * Reporting tools(optional): https://www.browserstack.com/guide/top-selenium-reporting-tools
 
 ## Youtube Tutorials
@@ -43,6 +40,8 @@
 * Webdriver Manager: https://mvnrepository.com/artifact/io.github.bonigarcia/webdrivermanager
 * JSON: https://mvnrepository.com/artifact/org.json/json
 
-## API Links
+## Utilities
 * Java HTTP Request: https://zetcode.com/java/getpostrequest/
 * Test APIs for development: https://httpbin.org/
+* Random Data API: https://random-data-api.com/documentation
+* Java Date Format: https://www.digitalocean.com/community/tutorials/java-simpledateformat-java-date-format
