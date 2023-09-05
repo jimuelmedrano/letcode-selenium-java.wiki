@@ -44,4 +44,5 @@
 * Java HTTP Request: https://zetcode.com/java/getpostrequest/
 * Test APIs for development: https://httpbin.org/
 * Random Data API: https://random-data-api.com/documentation
+* Getting value in JSONObject: https://www.baeldung.com/java-jsonobject-get-value
 * Java Date Format: https://www.digitalocean.com/community/tutorials/java-simpledateformat-java-date-format
