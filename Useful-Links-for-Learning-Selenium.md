@@ -14,6 +14,7 @@
 * Drag and Drop: https://www.selenium.dev/documentation/webdriver/actions_api/mouse/#drag-and-drop-on-element
 * Slider: https://findnerd.com/list/view/How-to-Automate-a-Slider-in-Selenium/739/
 * Java HTTP Request: https://zetcode.com/java/getpostrequest/
+* Random Data API: https://random-data-api.com/documentation
 * Reporting tools(optional): https://www.browserstack.com/guide/top-selenium-reporting-tools
 
 ## Youtube Tutorials
