@@ -32,6 +32,7 @@
 * Fix for Headless run issue: https://sqa.stackexchange.com/questions/33778/chromedriver-in-headless-mode-doesnt-work-correctly-because-of-windows-user-pol
 * Fix for connection reset: add implicit wait in the driver setup https://www.selenium.dev/documentation/webdriver/waits/
 * Get run time of java program: https://www.tutorialspoint.com/how-to-calculate-elapsed-execution-time-in-java
+* Sample of full selenium java framework: https://github.com/anhtester/AutomationFrameworkSelenium/tree/main
   
 ## Maven Dependencies
 * Selenium Java: https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java
